@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://hino-lab-unc.github.io/projects.html</loc>
-    <lastmod>2026-09-21T16:52:39.926Z</lastmod>
-  </url>
-  <url>
-    <loc>https://hino-lab-unc.github.io/publications.html</loc>
-    <lastmod>2026-09-21T16:52:39.926Z</lastmod>
-  </url>
-  <url>
-    <loc>https://hino-lab-unc.github.io/people.html</loc>
-    <lastmod>2026-09-21T16:52:39.926Z</lastmod>
-  </url>
-  <url>
-    <loc>https://hino-lab-unc.github.io/index.html</loc>
-    <lastmod>2026-09-21T16:52:39.921Z</lastmod>
-  </url>
-  <url>
     <loc>https://hino-lab-unc.github.io/news/260731-collins-rss/index.html</loc>
-    <lastmod>2026-09-21T16:52:39.926Z</lastmod>
-  </url>
-  <url>
-    <loc>https://hino-lab-unc.github.io/news/260921-hino-yale-cc/index.html</loc>
-    <lastmod>2026-09-21T16:52:39.926Z</lastmod>
-  </url>
-  <url>
-    <loc>https://hino-lab-unc.github.io/ul-pubs.ejs.html</loc>
-    <lastmod>2026-09-21T16:52:39.926Z</lastmod>
-  </url>
-  <url>
-    <loc>https://hino-lab-unc.github.io/people.ejs.html</loc>
-    <lastmod>2026-09-21T16:52:39.926Z</lastmod>
-  </url>
-  <url>
-    <loc>https://hino-lab-unc.github.io/ul-people.ejs.html</loc>
-    <lastmod>2026-09-21T16:52:39.926Z</lastmod>
+    <lastmod>2026-12-17T21:07:25.149Z</lastmod>
   </url>
   <url>
     <loc>https://hino-lab-unc.github.io/news.html</loc>
-    <lastmod>2026-09-21T16:52:39.921Z</lastmod>
+    <lastmod>2026-12-17T21:07:25.143Z</lastmod>
+  </url>
+  <url>
+    <loc>https://hino-lab-unc.github.io/people.html</loc>
+    <lastmod>2026-12-17T21:07:25.150Z</lastmod>
+  </url>
+  <url>
+    <loc>https://hino-lab-unc.github.io/index.html</loc>
+    <lastmod>2026-12-17T21:07:25.143Z</lastmod>
+  </url>
+  <url>
+    <loc>https://hino-lab-unc.github.io/ul-pubs.ejs.html</loc>
+    <lastmod>2026-12-17T21:07:25.150Z</lastmod>
+  </url>
+  <url>
+    <loc>https://hino-lab-unc.github.io/publications.html</loc>
+    <lastmod>2026-12-17T21:07:25.150Z</lastmod>
+  </url>
+  <url>
+    <loc>https://hino-lab-unc.github.io/ul-people.ejs.html</loc>
+    <lastmod>2026-12-17T21:07:25.150Z</lastmod>
+  </url>
+  <url>
+    <loc>https://hino-lab-unc.github.io/people.ejs.html</loc>
+    <lastmod>2026-12-17T21:07:25.150Z</lastmod>
+  </url>
+  <url>
+    <loc>https://hino-lab-unc.github.io/projects.html</loc>
+    <lastmod>2026-12-17T21:07:25.150Z</lastmod>
+  </url>
+  <url>
+    <loc>https://hino-lab-unc.github.io/news/260921-hino-yale-cc/index.html</loc>
+    <lastmod>2026-12-17T21:07:25.150Z</lastmod>
   </url>
 </urlset>

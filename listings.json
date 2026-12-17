@@ -1,11 +1,10 @@
 [
   {
-    "listing": "/projects.html",
-    "items": []
-  },
-  {
-    "listing": "/publications.html",
-    "items": []
+    "listing": "/news.html",
+    "items": [
+      "/news/260921-hino-yale-cc/index.html",
+      "/news/260731-collins-rss/index.html"
+    ]
   },
   {
     "listing": "/people.html",
@@ -19,10 +18,11 @@
     ]
   },
   {
-    "listing": "/news.html",
-    "items": [
-      "/news/260921-hino-yale-cc/index.html",
-      "/news/260731-collins-rss/index.html"
-    ]
+    "listing": "/publications.html",
+    "items": []
+  },
+  {
+    "listing": "/projects.html",
+    "items": []
   }
 ]
